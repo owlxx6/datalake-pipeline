@@ -15,3 +15,12 @@ exports/
 *.abf
 *.pbix
 *- Copie.csv
+# Documents internes, rapports et extraits de données réelles (jamais publiés)
+docs/
+*.docx
+*.pptx
+*.pdf
+powerbi/*.csv
+findings.md
+progress.md
+task_plan.md

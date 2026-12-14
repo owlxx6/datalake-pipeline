@@ -1,7 +1,12 @@
 # Datalake Pipeline — Crédit-Garantie
 
 Framework standardisé pour pipelines médaillon (Bronze / Silver / Gold)
-sur l'axe Crédit-Garantie de une banque.
+sur l'axe Crédit-Garantie d'une banque.
+
+Ce dépôt contient le code du framework, les configurations par table et des
+jeux de test fictifs. Les données, les dictionnaires métier, les rapports et
+les tableaux de bord alimentés par des données réelles restent chez l'entreprise
+et ne sont pas publiés.
 
 ## Structure
 
@@ -9,7 +14,7 @@ sur l'axe Crédit-Garantie de une banque.
 - `dags/` — DAGs Airflow et configs YAML par table
 - `scripts/` — outils (génération de configs, fixtures, etc.)
 - `tests/` — tests unitaires pytest
-- `canevas/` — dictionnaires de données Excel (source de vérité métier)
+- `powerbi/` — modèle sémantique et rapport Power BI (sans données)
 
 ## Développement
 

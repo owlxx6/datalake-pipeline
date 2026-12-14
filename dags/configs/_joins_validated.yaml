@@ -1,5 +1,5 @@
 # Référentiel des jointures validées par le diagramme métier.
-# Source : docs/diagram jointure.jpeg
+# Source : diagramme de jointures interne (non publié)
 # Statut : confirmed = validation directe par le diagramme.
 #          confirmed_with_caveat = validé mais avec note d'ambiguïté.
 # Mise à jour : 2026-04-25
